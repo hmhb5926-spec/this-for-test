@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+
+}
+.top-section{
+    max-width: 100%;
+}
+.flex{
+    display: flex;
+    align-items: center;
+}
+.container{
+    margin: 10px 70px;
+}
+
+.company-logo img{
+    width: 15%;
+}
+a{
+    text-decoration: none;
+    color: #000;
+
+}
+ul{
+    gap: 35px;
+    list-style: none;
+    display: inline-block;
+}
+.list-hover{
+    transition: 0.3s ease-in;
+    width: 20px;
+}
+.list-hover:hover{
+    color: blue;
+}
+
+.primary-btn{
+    color: #ffffff;
+    padding: 16px 10px;
+    background-color: rgb(225, 33, 33);
+    width: 56px;
+    border: solid 0.6px rgb(198, 4, 4);
+    padding: 3px 8px;
+    text-align: center;
+    margin-left: 60px;
+    border-radius: 15px 15px 15px 15px;
+    font-size: 0.9rem;
+    font-weight: 520;
+}
+.main-section{
+    max-width: 100%;
+    height: 100vh;
+    margin: 0 70px;
+    margin-bottom: 150px;
+
+}
+.right-section{
+
+     width: 50%;
+    height: 70vh;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+    /* display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    max-width: 50%;
+} */
+
+.item-1{
+    border-radius: 0px 70px 0px 70px;
+    grid-column: 1/4;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+   
+    background-image: url(./img/13290c7853faba343263867975698eb8.jpg);
+  
+
+}
+.item-2{
+    grid-column: 1/3;
+    border-radius: 0px 50px 0px 50px;
+
+ background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url(./img/31bdc2fe44cf0752af9a0b880f4173ee.jpg);
+   
+}
+   
+.item-3{
+     grid-column: 3/5;
+     border-radius: 2px 2px 2px 2px;
+ background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-image: url(./img/98ed0bc2d51b4dd295df22626870e283.jpg);
+   
+    
+}
+.left-section{
+    width: 50%;
+
+
+}
+.left-section p{
+    margin: 10px 0;
+    text-align: center;
+}
+.left-section h1{
+    font-size: 3rem;
+    margin: 10px 0;
+    text-align: center;
+}
